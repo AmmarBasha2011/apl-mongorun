@@ -1,0 +1,20 @@
+{
+  "name": "mongorun",
+  "package": "mongorun",
+  "version": "1.0.0",
+  "title": "مكتبة mongorun — مكتبة mrun للغة APL للغة APL",
+  "description": "مكتبة mrun للغة APL. كلمات عربية للغة APL تلف حزمة mrun.",
+  "entry": "mongorun_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mongorun"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mongorun"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mongorun"
+}
