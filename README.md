@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة mongorun للغة APL
 
 مكتبة mrun للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mrun`.
